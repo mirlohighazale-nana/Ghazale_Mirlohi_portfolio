@@ -26,7 +26,7 @@ npm start
 
 To add artwork, place the original in `public/projects/` and add its path, caption, alt text, width, and height in the project’s `images` array. The gallery fits artwork inside its frame, and the lightbox serves the original file.
 
-The editorial cover uses local Spicy Sale, Piecah Demo, and DM Sans in [app/fonts](app/fonts). The bundled Spicy Sale terms permit personal and commercial use. Piecah Demo is licensed for personal use only. DM Sans uses the SIL Open Font License. The two display font binaries are ignored by Git because the supplied terms do not explicitly grant public redistribution. Use your licensed copies as `app/fonts/spicy-sale.otf` and `app/fonts/piecah-demo.otf` for a local build. Before a public release, confirm that the selected licenses cover both repository distribution and website embedding, or use approved replacements.
+The editorial cover uses local Spicy Sale, Piecah Demo, and DM Sans in [app/fonts](app/fonts). The original Spicy Sale terms permit personal and commercial use. Piecah Demo is licensed for personal use only. DM Sans uses the [SIL Open Font License](app/fonts/dm-sans-ofl.txt). The display font binaries and their local terms files are excluded from Git. Use your licensed copies as `app/fonts/spicy-sale.otf` and `app/fonts/piecah-demo.otf` for a local build. Before a public release, confirm that the selected licenses cover both repository distribution and website embedding, or use approved replacements.
 
 ## Static export for GitHub Pages
 
